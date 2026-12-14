@@ -3,6 +3,8 @@ export type Area = {
   slug: string;
   name: string;
   county: string;
+  state?: string;
+  priority?: boolean;
   headline: string;
   intro: string;
   tips: { title: string; text: string }[];
@@ -351,5 +353,194 @@ export const areas: Area[] = [
     ],
     "question": "Can I get one estimate for any Midwest destination?",
     "answer": "A quote requires a specific destination ZIP and vehicle. If you are choosing between destinations, request separate estimates rather than relying on a regional average."
+  },
+  {
+    "slug": "miami",
+    "name": "Miami",
+    "county": "Miami-Dade County",
+    "state": "Florida",
+    "priority": true,
+    "headline": "Sort out garage, island or port access first",
+    "intro": "A Brickell high-rise, a mainland dealership and PortMiami are different pickup situations. Give Ark the exact ZIP and tell us whether the vehicle is in a garage, behind a gate, or headed to a terminal. A normal street-to-street quote does not include port handling or overseas shipping.",
+    "tips": [
+      {
+        "title": "High-rise handoffs",
+        "text": "Get the building's vehicle release and outdoor loading instructions. The truck may not fit the same entrance as your car."
+      },
+      {
+        "title": "Beach and island addresses",
+        "text": "Use the exact address if the car is across a causeway or at a different property than the mailing address."
+      }
+    ],
+    "question": "Can Ark pick up from PortMiami?",
+    "answer": "Ask Ark to confirm the terminal and release documents before scheduling. Security clearance and terminal appointments are separate from a standard door-to-door quote."
+  },
+  {
+    "slug": "fort-lauderdale",
+    "name": "Fort Lauderdale",
+    "county": "Broward County",
+    "state": "Florida",
+    "priority": true,
+    "headline": "Distinguish a beachside pickup from a dealer or terminal handoff",
+    "intro": "Tell Ark if the car is at a beachside condo, an inland dealership, or near Port Everglades. Flag bridge approaches, tight driveways and limited curb access so the carrier can coordinate a legal loading point before dispatch.",
+    "tips": [
+      {
+        "title": "Condo and marina properties",
+        "text": "Ask the property manager about commercial vehicle access and whether your contact can bring the car to an approved surface loading area."
+      },
+      {
+        "title": "Dealer and auction pickups",
+        "text": "Provide release confirmation, the lot entrance and the latest time the vehicle can be collected."
+      }
+    ],
+    "question": "Can the transporter meet me at Port Everglades?",
+    "answer": "Give Ark the exact terminal and the purpose of the handoff. Terminal access or port processing needs separate confirmation and is not included by default."
+  },
+  {
+    "slug": "tampa",
+    "name": "Tampa",
+    "county": "Hillsborough County",
+    "state": "Florida",
+    "priority": true,
+    "headline": "Confirm which side of the bay the car is on",
+    "intro": "Use the vehicle's actual ZIP, not just Tampa Bay. A South Tampa garage, a dealer near an interstate and an address across the bay have different approaches and turnaround options. If you have to move the car to a different address before pickup, send that address before dispatch.",
+    "tips": [
+      {
+        "title": "Downtown and neighborhood streets",
+        "text": "Check curb rules and commercial access, especially if you're coordinating with a household moving truck."
+      },
+      {
+        "title": "Dealer transfers",
+        "text": "Give the carrier a receiving entrance and backup contact if arrival may fall outside sales hours."
+      }
+    ],
+    "question": "Does a Tampa quote also cover St. Petersburg?",
+    "answer": "Ask for an updated quote with the exact ZIP if the vehicle is on the other side of the bay. The route and pickup options may change."
+  },
+  {
+    "slug": "orlando",
+    "name": "Orlando",
+    "county": "Orange County",
+    "state": "Florida",
+    "priority": true,
+    "headline": "Don't leave the car checkout until the hotel checkout",
+    "intro": "Specify whether the car is at a home, campus, dealership, resort or garage. For a resort stay, confirm that you can reach the vehicle after checkout and name a backup contact if the carrier window might extend beyond your departure.",
+    "tips": [
+      {
+        "title": "Resort and hotel loading",
+        "text": "Ask the property where a long carrier may stop. Valet lanes and garage entrances may not be suitable for loading."
+      },
+      {
+        "title": "Airport-area handoffs",
+        "text": "If a flight sets your deadline, arrange a permitted handoff away from passenger pickup lanes and leave time for inspection."
+      }
+    ],
+    "question": "Can I book an exact pickup hour before my flight?",
+    "answer": "Discuss your flight and access deadlines when requesting a quote. Have a local contact available instead of assuming the truck can arrive at an exact time."
+  },
+  {
+    "slug": "atlanta",
+    "name": "Atlanta",
+    "county": "Georgia",
+    "state": "Georgia",
+    "priority": true,
+    "headline": "Pin down the metro address and receiving hours",
+    "intro": "A Florida-to-Atlanta move may end at a downtown garage, a dealership outside the perimeter or an auction lot. Give Ark the real destination and confirm where the driver can load or unload, rather than using an Atlanta ZIP that belongs to a different property.",
+    "tips": [
+      {
+        "title": "Downtown deliveries",
+        "text": "Arrange a legal surface-level handoff with the property if the carrier can't access the garage or curb."
+      },
+      {
+        "title": "Auctions and dealers",
+        "text": "Confirm the lot's release reference, pickup window and vehicle running condition before sending a carrier."
+      }
+    ],
+    "question": "Do you quote Atlanta to Florida as well?",
+    "answer": "Yes. Use your actual Atlanta-area pickup ZIP and Florida delivery ZIP. If a dealer or storage lot is involved, include its receiving and release hours."
+  },
+  {
+    "slug": "dallas",
+    "name": "Dallas",
+    "county": "Texas",
+    "state": "Texas",
+    "priority": true,
+    "headline": "Use the real Dallas–Fort Worth pickup ZIP",
+    "intro": "A car moving between Florida and Dallas may actually be parked in a different Dallas–Fort Worth city. Quote the actual ZIP and identify who will release the vehicle. If moving several cars, provide each vehicle's size and running condition rather than assuming one estimate fits the entire lot.",
+    "tips": [
+      {
+        "title": "Metro addresses",
+        "text": "Confirm the vehicle location if the buyer, title paperwork and dealer lot list different addresses."
+      },
+      {
+        "title": "Dealer shipments",
+        "text": "Share the inventory contact and the entrance that can handle a transporter instead of routing the driver to the sales office."
+      }
+    ],
+    "question": "Can I use a Dallas address if the car is in Fort Worth?",
+    "answer": "Use the Fort Worth address and ZIP if that is where it will actually be loaded. A different handoff location can change the quote."
+  },
+  {
+    "slug": "houston",
+    "name": "Houston",
+    "county": "Texas",
+    "state": "Texas",
+    "priority": true,
+    "headline": "Separate residential handoffs from freight-terminal deliveries",
+    "intro": "For Houston to Florida or the reverse, name the exact ZIP and whether the vehicle is at a residence, dealer, storage facility or port terminal. Let the carrier know where it can wait without blocking gates or traffic.",
+    "tips": [
+      {
+        "title": "Industrial addresses",
+        "text": "Verify the right entrance and site contact; driver's gate check-in can be different from the visitor entrance."
+      },
+      {
+        "title": "Port-related shipments",
+        "text": "Confirm terminal acceptance, release paperwork and access with the operator before scheduling. A typical vehicle quote is not a port service."
+      }
+    ],
+    "question": "Can I book Houston port delivery on the normal form?",
+    "answer": "Use the form to start the conversation, but tell Ark about the terminal and your cutoff. Don't assume the quoted service includes terminal fees or processing."
+  },
+  {
+    "slug": "laredo",
+    "name": "Laredo",
+    "county": "Texas",
+    "state": "Texas",
+    "priority": true,
+    "headline": "Specify which side of the border is in scope",
+    "intro": "For a Florida–Laredo move, provide the U.S. pickup or delivery address and who controls the vehicle at that location. If the final destination is across the border, ask about that separately; this page covers domestic transport to or from Laredo only.",
+    "tips": [
+      {
+        "title": "Domestic handoff",
+        "text": "If the car is at a dealer or storage yard, confirm the release reference, lot hours and the street entrance for transporters."
+      },
+      {
+        "title": "Border transfer",
+        "text": "Do not list an address across the border as if it were a Laredo street delivery. Confirm separate arrangements before shipping."
+      }
+    ],
+    "question": "Does a Laredo quote cover delivery into Mexico?",
+    "answer": "No. Request a quote for the U.S. leg using your exact ZIP codes. Cross-border transport or customs handling is not covered by the domestic route guide."
+  },
+  {
+    "slug": "ohio",
+    "name": "Ohio",
+    "county": "Midwest",
+    "state": "Ohio",
+    "priority": true,
+    "headline": "Quote the Ohio ZIP, not the whole state",
+    "intro": "Florida-to-Ohio and Ohio-to-Florida moves vary depending on whether the car is going to Cleveland, Columbus, Cincinnati or another market. Give Ark the exact route, your pickup window and whether it is a seasonal move, dealership transfer or a new purchase.",
+    "tips": [
+      {
+        "title": "Winter pickups",
+        "text": "Make sure snow or ice hasn't blocked access to the vehicle or the loading point. Keep the release contact reachable if conditions change."
+      },
+      {
+        "title": "Seasonal returns",
+        "text": "If you are returning north after winter, ask about a separate return leg rather than carrying over the first price or date."
+      }
+    ],
+    "question": "Do all Ohio destinations cost the same from Florida?",
+    "answer": "No. Ask for quotes on the exact ZIP pair and vehicle, particularly if you're choosing among several destinations."
   }
 ];

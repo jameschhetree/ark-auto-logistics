@@ -52,6 +52,26 @@ export default function FloridaCarShipping() {
           </div>
         </div>
       </section>
+      <section id="priority-markets" aria-labelledby="priority-title" className="bg-white py-14 sm:py-20">
+        <div className="ark-container">
+          <p className="ark-eyebrow">Featured service areas</p>
+          <h2 id="priority-title">Find your car shipping market</h2>
+          <p className="mt-4 max-w-2xl">Get pickup and delivery tips for the cities and regions Ark is focusing on, then request a quote for your exact route.</p>
+          <div className="mt-8 grid gap-7 sm:grid-cols-2">
+            {[
+              { label: "Florida", guides: areas.filter((area) => area.priority && area.state === "Florida") },
+              { label: "Georgia, Texas & Ohio", guides: areas.filter((area) => area.priority && area.state !== "Florida") },
+            ].map(({ label, guides }) => (
+              <div key={label} className="border-t border-black/20 pt-5">
+                <h3>{label}</h3>
+                <ul className="mt-5 grid gap-3 sm:grid-cols-2">
+                  {guides.map((area) => <li key={area.slug}><Link className="block rounded-sm border border-black/20 px-3 py-3 font-semibold hover:underline" href={shippingBase + "/" + area.slug}>{area.name} ↗</Link></li>)}
+                </ul>
+              </div>
+            ))}
+          </div>
+        </div>
+      </section>
       <section aria-labelledby="florida-options" className="bg-[#f5f1ec] py-14 sm:py-20">
         <div className="ark-container">
           <h2 id="florida-options">Choose how to ship</h2>
@@ -79,7 +99,7 @@ export default function FloridaCarShipping() {
       </section>
       <section aria-labelledby="daytona-area" className="bg-white py-14 sm:py-20">
         <div className="ark-container">
-          <p className="ark-eyebrow">Daytona area</p>
+          <p className="ark-eyebrow">More Florida guides</p>
           <h2 id="daytona-area">Local pickup and delivery guides</h2>
           <p className="mt-3 max-w-2xl">Find pickup and delivery guides for individual Florida cities and counties.</p>
           <div className="mt-8 grid gap-8 sm:grid-cols-2">
