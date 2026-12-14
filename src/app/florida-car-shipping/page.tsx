@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import { areas, shippingBase } from "@/lib/florida-shipping-areas";
 
 const title = "Florida Car Shipping & Auto Transport | Ark Auto Logistics";
 const description = "Shipping a car to or from Florida? Compare open and enclosed auto transport, plan your pickup, and request a free quote from Ark Auto Logistics.";
@@ -74,6 +75,28 @@ export default function FloridaCarShipping() {
             <li><strong>Flag access restrictions.</strong> Let Ark know about gates, condo rules, narrow streets or a scheduled auction release.</li>
             <li><strong>Share a pickup window.</strong> If your move falls around a holiday or the start of snowbird season, give as much flexibility as your plans allow.</li>
           </ul>
+        </div>
+      </section>
+      <section aria-labelledby="daytona-area" className="bg-white py-14 sm:py-20">
+        <div className="ark-container">
+          <p className="ark-eyebrow">Daytona area</p>
+          <h2 id="daytona-area">Local pickup and delivery guides</h2>
+          <p className="mt-3 max-w-2xl">Find the relevant guide before booking, from beachside condo handoffs to a car stored inland.</p>
+          <div className="mt-8 grid gap-8 sm:grid-cols-2">
+            {["Volusia County", "Flagler County"].map((county) => {
+              const overview = areas.find((area) => area.name === county);
+              return (
+                <div key={county} className="border-t border-black/20 pt-5">
+                  <h3>{overview ? <Link href={shippingBase + "/" + overview.slug} className="underline underline-offset-4">{county}</Link> : county}</h3>
+                  <ul className="mt-4 flex flex-wrap gap-x-5 gap-y-3">
+                    {areas.filter((area) => area.county === county && area.name !== county).map((area) => (
+                      <li key={area.slug}><Link href={shippingBase + "/" + area.slug} className="underline underline-offset-4 hover:text-ark-red">{area.name}</Link></li>
+                    ))}
+                  </ul>
+                </div>
+              );
+            })}
+          </div>
         </div>
       </section>
       <section aria-labelledby="florida-faq" className="bg-[#f5f1ec] py-14 sm:py-20">
