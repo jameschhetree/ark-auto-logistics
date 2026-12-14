@@ -15,7 +15,9 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const area = getArea((await params).area);
   if (!area) notFound();
   const title = `${area.name} Car Shipping | Ark Auto Logistics`;
-  const description = `Shipping a car to or from ${area.name}, Florida? ${area.headline}. See local pickup tips and request a vehicle transport quote.`;
+  const description = area.county === "Interstate routes"
+    ? `Shipping a car between ${area.name.replace(" to ", " and ")}? See pickup tips for both directions and request a vehicle transport quote.`
+    : `Shipping a car to or from ${area.name}, Florida? ${area.headline}. See local pickup tips and request a vehicle transport quote.`;
   const url = `${shippingBase}/${area.slug}`;
   return { title, description, alternates: { canonical: url }, openGraph: { title, description, url, type: "website" } };
 }
@@ -23,6 +25,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
 export default async function LocalShippingPage({ params }: Props) {
   const area = getArea((await params).area);
   if (!area) notFound();
+  const isRoute = area.county === "Interstate routes";
   const isCounty = area.name === area.county;
   const county = areas.find((candidate) => candidate.name === area.county);
   const related = areas.filter((candidate) => candidate.county === area.county && candidate.slug !== area.slug && candidate.name !== area.county);
@@ -39,9 +42,9 @@ export default async function LocalShippingPage({ params }: Props) {
             <span aria-hidden="true">/</span>
             <span aria-current="page">{area.name}</span>
           </nav>
-          <p className="ark-eyebrow">Ark Auto Logistics · Florida pickup and delivery</p>
+          <p className="ark-eyebrow">Ark Auto Logistics · {isRoute ? "Interstate car shipping" : "Florida pickup and delivery"}</p>
           <h1 className="mt-4 max-w-4xl text-5xl leading-none sm:text-7xl">{area.name} car shipping</h1>
-          <p className="mt-6 max-w-2xl text-lg text-ark-muted">Ark coordinates open and enclosed vehicle transport to and from {area.name}, Florida. Send your two ZIP codes and vehicle details for a route-specific quote.</p>
+          <p className="mt-6 max-w-2xl text-lg text-ark-muted">{isRoute ? `Ark coordinates open and enclosed vehicle transport between ${area.name.replace(" to ", " and ")}. Send your two ZIP codes and vehicle details for a route-specific quote.` : `Ark coordinates open and enclosed vehicle transport to and from ${area.name}, Florida. Send your two ZIP codes and vehicle details for a route-specific quote.`}</p>
           <Link className="ark-button mt-8" href="/#quote">Get a free quote ↗</Link>
         </div>
       </section>
@@ -68,7 +71,7 @@ export default async function LocalShippingPage({ params }: Props) {
       </section>
       <section className="bg-[#f5f1ec] py-14" aria-labelledby="nearby">
         <div className="ark-container">
-          <h2 id="nearby">{isCounty ? "City pickup guides" : "Nearby pickup guides"}</h2>
+          <h2 id="nearby">{isRoute ? "Other interstate shipping guides" : isCounty ? "City pickup guides" : "Nearby pickup guides"}</h2>
           <ul className="mt-5 flex flex-wrap gap-x-6 gap-y-3">
             {(isCounty ? related : related.slice(0, 4)).map((item) => <li key={item.slug}><Link href={shippingBase + "/" + item.slug} className="underline underline-offset-4">{item.name}</Link></li>)}
           </ul>

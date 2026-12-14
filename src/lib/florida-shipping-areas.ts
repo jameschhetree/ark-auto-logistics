@@ -294,5 +294,62 @@ export const areas: Area[] = [
     ],
     "question": "What should I include in a Flagler County quote request?",
     "answer": "Send the origin and destination ZIP codes, year and model, pickup window, running condition and any gate or loading restriction you already know about."
+  },
+  {
+    "slug": "florida-to-georgia",
+    "name": "Florida to Georgia",
+    "county": "Interstate routes",
+    "headline": "Plan the next handoff north or south",
+    "intro": "Request a quote for a vehicle moving between Florida and Georgia, in either direction. An ocean-side move toward Savannah and a delivery in metro Atlanta are different trips even if both end in Georgia. Start with the actual ZIP codes and tell Ark what windows each end can accept.",
+    "tips": [
+      {
+        "title": "Coastal versus inland",
+        "text": "A coastal Georgia handoff near Savannah or Brunswick isn't interchangeable with an inland destination. Specify the delivery ZIP and any loading restrictions up front."
+      },
+      {
+        "title": "Short-notice moves",
+        "text": "If you are relocating for work or buying from an auction, confirm the release date and who can meet the driver at each end."
+      }
+    ],
+    "question": "Can I ship from Georgia back to Florida later?",
+    "answer": "Yes. Request the return leg separately, including its own ZIP codes and pickup window. Don't assume the outbound price or schedule applies to the return."
+  },
+  {
+    "slug": "florida-to-maryland",
+    "name": "Florida to Maryland",
+    "county": "Interstate routes",
+    "headline": "Coordinate both ends of your East Coast move",
+    "intro": "Get a quote for Florida-to-Maryland or Maryland-to-Florida car shipping. A handoff in the Baltimore area is different from a delivery to a Montgomery County neighborhood or Maryland's Eastern Shore. Give Ark the actual ZIP codes and tell both contacts which window they can cover.",
+    "tips": [
+      {
+        "title": "Seasonal moves",
+        "text": "If the car is moving ahead of you, assign a contact at each end and share the key handoff plan before you travel."
+      },
+      {
+        "title": "Garage and street access",
+        "text": "For an apartment or urban delivery, confirm the carrier's staging location, not just the passenger-car parking address."
+      }
+    ],
+    "question": "Can I set up the Maryland and Florida legs together?",
+    "answer": "Include both directions in your request, but allow each leg its own dates, pickup instructions and quote."
+  },
+  {
+    "slug": "florida-to-midwest",
+    "name": "Florida to the Midwest",
+    "county": "Interstate routes",
+    "headline": "Quote the specific Midwest market, not the region",
+    "intro": "Ask Ark about car shipping between Florida and a Midwest destination such as Ohio, Illinois, Indiana or Michigan. Those markets aren't one route or one price. Share the exact ZIP pair and say whether the vehicle is relocating permanently, returning after the season or shipping for a purchase.",
+    "tips": [
+      {
+        "title": "Seasonal and winter moves",
+        "text": "Give a realistic pickup window and a reachable destination contact; severe weather can affect loading conditions and travel timing."
+      },
+      {
+        "title": "Open or enclosed",
+        "text": "Open is an option for many daily drivers. Discuss enclosed transport for specialty cars or when you want extra protection from road exposure."
+      }
+    ],
+    "question": "Can I get one estimate for any Midwest destination?",
+    "answer": "A quote requires a specific destination ZIP and vehicle. If you are choosing between destinations, request separate estimates rather than relying on a regional average."
   }
 ];

@@ -81,9 +81,12 @@ export default function FloridaCarShipping() {
         <div className="ark-container">
           <p className="ark-eyebrow">Daytona area</p>
           <h2 id="daytona-area">Local pickup and delivery guides</h2>
-          <p className="mt-3 max-w-2xl">Find the relevant guide before booking, from beachside condo handoffs to a car stored inland.</p>
+          <p className="mt-3 max-w-2xl">Find pickup and delivery guides for individual Florida cities and counties.</p>
           <div className="mt-8 grid gap-8 sm:grid-cols-2">
-            {["Volusia County", "Flagler County"].map((county) => {
+            {areas.filter((area) => area.name === area.county).map((entry) => entry.name).sort((a, b) => {
+              const order = ["Volusia County", "Flagler County"];
+              return (order.includes(a) ? order.indexOf(a) : 2) - (order.includes(b) ? order.indexOf(b) : 2) || a.localeCompare(b);
+            }).map((county) => {
               const overview = areas.find((area) => area.name === county);
               return (
                 <div key={county} className="border-t border-black/20 pt-5">
@@ -97,6 +100,18 @@ export default function FloridaCarShipping() {
               );
             })}
           </div>
+        </div>
+      </section>
+      <section id="interstate-routes" aria-labelledby="interstate-title" className="bg-ark-bg py-14 sm:py-20 text-white">
+        <div className="ark-container">
+          <p className="ark-eyebrow">Beyond Florida</p>
+          <h2 id="interstate-title">Interstate car shipping</h2>
+          <p className="mt-4 max-w-2xl text-ark-muted">Moving in either direction? Compare handoff details and what to include in a route-specific quote.</p>
+          <ul className="mt-7 grid gap-4 sm:grid-cols-3">
+            {areas.filter((area) => area.county === "Interstate routes").map((area) => (
+              <li key={area.slug}><Link className="block border border-ark-border p-4 font-semibold underline underline-offset-4" href={shippingBase + "/" + area.slug}>{area.name} ↗</Link></li>
+            ))}
+          </ul>
         </div>
       </section>
       <section aria-labelledby="florida-faq" className="bg-[#f5f1ec] py-14 sm:py-20">
