@@ -31,6 +31,7 @@ export function Footer() {
             <Link href="/">Home</Link>
             <Link href="/#about">About Ark</Link>
             <Link href="/#services">Services</Link>
+            <Link href="/florida-car-shipping">Florida Car Shipping</Link>
             <Link href="/#testimonials">Testimonials</Link>
             <Link href="/contact">Contact</Link>
           </nav>

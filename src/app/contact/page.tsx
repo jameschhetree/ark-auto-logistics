@@ -2,6 +2,7 @@ import { QuoteForm } from "@/components/QuoteForm";
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
+  alternates: { canonical: "/contact" },
   title: "Contact | Ark Auto Logistics",
   description:
     "Get in touch with Ark Auto Logistics. Request a free quote for vehicle transportation across the United States.",

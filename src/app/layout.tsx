@@ -13,6 +13,7 @@ const geistSans = Geist({
 const oswald = Oswald({ variable: "--font-ark-display", subsets: ["latin"], display: "swap" });
 
 export const metadata: Metadata = {
+  metadataBase: new URL("https://www.arkautologistics.com"),
   title: "Ark Auto Logistics | Reliable Vehicle Transportation",
   description:
     "Licensed & insured auto transport across the United States. Open & enclosed carrier options for dealers, auctions, businesses, and individuals. Get a free quote today.",
