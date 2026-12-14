@@ -25,7 +25,7 @@ export function Introduction() {
                 </span>
                 <h3>{item}</h3>
                 <small>
-                  ARK AUTO LOGISTICS <span aria-hidden="true">↗</span>
+                  ARK AUTO LOGISTICS
                 </small>
               </div>
             ),
@@ -65,7 +65,7 @@ export function DealerStory() {
             <li>Shipment updates and dedicated support</li>
           </ul>
           <a className="ark-button" href="#quote">
-            Request Dealer Pricing <span aria-hidden="true">↗</span>
+            Request Dealer Pricing
           </a>
         </div>
       </div>
@@ -151,7 +151,7 @@ export function Questions() {
             Talk it through with our team.
           </p>
           <a className="ark-text-link" href="tel:3014078822">
-            (301) 407-8822 ↗
+            (301) 407-8822
           </a>
         </div>
         <div>

@@ -23,7 +23,7 @@ export function Footer() {
               options, with support from pickup to delivery.
             </p>
             <Link className="ark-button" href="/#quote">
-              Request a Quote ↗
+              Request a Quote
             </Link>
           </div>
           <nav aria-label="Footer">
@@ -31,6 +31,7 @@ export function Footer() {
             <Link href="/">Home</Link>
             <Link href="/#about">About Ark</Link>
             <Link href="/#services">Services</Link>
+            <Link href="/car-shipping">Car Shipping by State</Link>
             <Link href="/florida-car-shipping">Florida Car Shipping</Link>
             <Link href="/#testimonials">Testimonials</Link>
             <Link href="/contact">Contact</Link>
@@ -46,7 +47,7 @@ export function Footer() {
         </div>
         <div className="ark-footer-bottom">
           <span>© 2026 Ark Auto Logistics. All rights reserved.</span>
-          <a href="#main-content">Back to top ↑</a>
+          <a href="#main-content">Back to top</a>
         </div>
       </div>
     </footer>

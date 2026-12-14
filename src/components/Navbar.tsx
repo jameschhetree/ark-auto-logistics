@@ -47,7 +47,6 @@ export function Navbar() {
           ))}
         </nav>
         <a className="ark-call" href="tel:3014078822">
-          <span aria-hidden="true">↗</span>
           <span>
             <small>CALL ARK AUTO</small>(301) 407-8822
           </span>
@@ -76,7 +75,6 @@ export function Navbar() {
             <Link key={l.label} href={l.href} onClick={() => setOpen(false)}>
               <small>0{i + 1}</small>
               {l.label}
-              <span>↗</span>
             </Link>
           ))}
           <a href="tel:3014078822">Call (301) 407-8822</a>

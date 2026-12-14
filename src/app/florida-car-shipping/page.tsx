@@ -47,8 +47,9 @@ export default function FloridaCarShipping() {
             Moving a car to or from Florida? Ark coordinates open and enclosed vehicle transport for relocations, seasonal moves, dealerships and auction buyers. Share both ZIP codes to confirm your route and get a free quote.
           </p>
           <div className="mt-8 flex flex-wrap gap-3">
-            <Link className="ark-button" href="/#quote">Get a free quote ↗</Link>
+            <Link className="ark-button" href="/#quote">Get a free quote</Link>
             <a className="ark-button ark-button-outline" href="tel:3014078822">Call (301) 407-8822</a>
+            <Link className="ark-button ark-button-outline" href="/car-shipping">Browse all 50 states</Link>
           </div>
         </div>
       </section>
@@ -65,7 +66,7 @@ export default function FloridaCarShipping() {
               <div key={label} className="border-t border-black/20 pt-5">
                 <h3>{label}</h3>
                 <ul className="mt-5 grid gap-3 sm:grid-cols-2">
-                  {guides.map((area) => <li key={area.slug}><Link className="block rounded-sm border border-black/20 px-3 py-3 font-semibold hover:underline" href={shippingBase + "/" + area.slug}>{area.name} ↗</Link></li>)}
+                  {guides.map((area) => <li key={area.slug}><Link className="block rounded-sm border border-black/20 px-3 py-3 font-semibold hover:underline" href={shippingBase + "/" + area.slug}>{area.name}</Link></li>)}
                 </ul>
               </div>
             ))}
@@ -129,7 +130,7 @@ export default function FloridaCarShipping() {
           <p className="mt-4 max-w-2xl text-ark-muted">Moving in either direction? Compare handoff details and what to include in a route-specific quote.</p>
           <ul className="mt-7 grid gap-4 sm:grid-cols-3">
             {areas.filter((area) => area.county === "Interstate routes").map((area) => (
-              <li key={area.slug}><Link className="block border border-ark-border p-4 font-semibold underline underline-offset-4" href={shippingBase + "/" + area.slug}>{area.name} ↗</Link></li>
+              <li key={area.slug}><Link className="block border border-ark-border p-4 font-semibold underline underline-offset-4" href={shippingBase + "/" + area.slug}>{area.name}</Link></li>
             ))}
           </ul>
         </div>
@@ -145,7 +146,7 @@ export default function FloridaCarShipping() {
               </div>
             ))}
           </dl>
-          <Link className="ark-button mt-5" href="/#quote">Request a Florida shipping quote ↗</Link>
+          <Link className="ark-button mt-5" href="/#quote">Request a Florida shipping quote</Link>
         </div>
       </section>
     </div>

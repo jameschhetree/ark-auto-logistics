@@ -28,7 +28,7 @@ export function Hero() {
         </p>
         <div className="ark-actions">
           <a className="ark-button" href="tel:3014078822">
-            Call Ark Now <span aria-hidden="true">↗</span>
+            Call Ark Now
           </a>
           <a className="ark-button ark-button-outline" href="#quote">
             Get a Free Quote <span aria-hidden="true">→</span>

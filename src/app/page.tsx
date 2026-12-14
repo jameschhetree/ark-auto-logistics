@@ -38,7 +38,10 @@ export default function Home() {
             <p className="ark-eyebrow">Featured service area</p>
             <h2 id="florida-service">Shipping to or from Florida?</h2>
           </div>
-          <Link className="ark-button" href="/florida-car-shipping">Explore Florida car shipping ↗</Link>
+          <div className="flex flex-wrap gap-3">
+            <Link className="ark-button" href="/florida-car-shipping">Explore Florida car shipping</Link>
+            <Link className="ark-button ark-button-outline" href="/car-shipping">Browse all 50 states</Link>
+          </div>
         </div>
       </section>
       <TransportGallery />

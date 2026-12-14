@@ -127,9 +127,6 @@ textarea:focus {
   line-height: 1.2;
   border: 1px solid #c54458;
 }
-.ark-call > span:first-child {
-  font-size: 24px;
-}
 .ark-call small {
   display: block;
   font-size: 10px;

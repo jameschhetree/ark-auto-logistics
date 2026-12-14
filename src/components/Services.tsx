@@ -53,7 +53,7 @@ export function Services() {
                 <h3>{service.title}</h3>
                 <p>{service.copy}</p>
                 <a href="#quote">
-                  Request a Quote <span aria-hidden="true">↗</span>
+                  Request a Quote
                 </a>
               </div>
             </article>

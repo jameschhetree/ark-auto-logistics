@@ -64,7 +64,7 @@ export default async function LocalShippingPage({ params }: Props) {
           <p className="ark-eyebrow">Ark Auto Logistics · {isRoute ? "Interstate car shipping" : "Florida pickup and delivery"}</p>
           <h1 className="mt-4 max-w-4xl text-5xl leading-none sm:text-7xl">{area.name} car shipping</h1>
           <p className="mt-6 max-w-2xl text-lg text-ark-muted">{isRoute ? `Ark coordinates open and enclosed vehicle transport between ${area.name.replace(" to ", " and ")}. Send your two ZIP codes and vehicle details for a route-specific quote.` : `Ark coordinates open and enclosed vehicle transport to and from ${place}. Send your two ZIP codes and vehicle details for a route-specific quote.`}</p>
-          <Link className="ark-button mt-8" href="/#quote">Get a free quote ↗</Link>
+          <Link className="ark-button mt-8" href="/#quote">Get a free quote</Link>
         </div>
       </section>
       <section className="bg-[#f5f1ec] py-14 sm:py-20" aria-labelledby="pickup-tips">
